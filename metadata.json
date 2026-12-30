@@ -1,0 +1,10 @@
+{
+  "name": "Collins Land Services, LLC",
+  "description": "Collins Land Services, LLC | Forestry Mulching, Land Clearing, Tree Services, Right-of-Way & Storm Cleanup — Havana, Tallahassee & North Florida\n1055 Scotland Rd, Havana, FL 32333 · (850) 739-8733 · info@collinsland.com\nVeteran Owned · Established 2018 · Forestry Mulching • Land Clearing • Tree Services • Right-of-Way Clearing • Storm Cleanup & Debris Hauling",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
